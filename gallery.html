@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width">
+  <title>ABC Fitness Studio | Gallery</title>
+    
+    
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="script.js"></script>
+  </head>
+
+<body>
+  <header>
+    <a href="index.html">
+      <img src="images/ABC logo.png" alt="ABC Fitness Studio logo" width="220">
+    </a>
+
+    <h1>ABC Fitness Studio</h1>
+
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us / Contact</a></li>
+        <li><a href="custom.html">Custom</a></li>
+      </ul>
+      <button type="button" aria-label="Menu">☰</button>
+    </nav>
+
+  </header>
+
+  <main>
+    <h2>Gallery</h2>
+    <h3>Products</h3>
+
+    <button type="button" id="viewCartBtn">View Shopping Cart</button>
+
+    <!--
+    <button type="button" id="clearCartBtn">Clear Cart</button>
+<button type="button" id="processOrderBtn">Process Order</button>
+    -->
+<div id="cartModal" class="modal" aria-hidden="true">
+  <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+    <button type="button" id="closeCartBtn" aria-label="Close">✕</button>
+
+    <h2 id="cartTitle">Shopping Cart</h2>
+
+    <ul id="cartItemsList"></ul>
+
+    <div class="modal-actions">
+      <button type="button" id="clearCartBtn">Clear Cart</button>
+      <button type="button" id="processOrderBtn">Process Order</button>
+    </div>
+  </div>
+</div>
+
+    <table>
+      <caption>ABC Fitness Products & Services</caption>
+    
+      <!-- Row 1 -->
+      <tr>
+        <td>
+          <img src="images/Client2_TeeShirt.jpg" alt="ABC Fitness tee shirt" width="200">
+          <h4>Tee Shirt</h4>
+          <p>ABC branded tee.</p>
+          <button type="button" class="add-to-cart" data-item="Tee Shirt">Add to Cart</button>
+        </td>
+    
+        <td>
+          <img src="images/Client2_YogaMat.jpg" alt="ABC Yoga mat" width="200">
+          <h4>Yoga Mat</h4>
+          <p>Comfort + grip for stretching and yoga.</p>
+          <button type="button" class="add-to-cart" data-item="Yoga Mat">Add to Cart</button>
+        </td>
+    
+        <td>
+          <img src="images/Client2_WaterBottle.jpg" alt="ABC Fitness water bottle" width="200">
+          <h4>Water Bottle</h4>
+          <p>Stay hydrated during every workout.</p>
+          <button type="button" class="add-to-cart" data-item="Water Bottle">Add to Cart</button>
+        </td>
+      </tr>
+    
+      <!-- Row 2 -->
+      <tr>
+        <td>
+          <img src="images/Client2_GroupKickboxing.jpg" alt="Group kickboxing class" width="200">
+          <h4>Group Kickboxing</h4>
+          <p>High-energy kickboxing class for all levels.</p>
+          <button type="button" class="add-to-cart" data-item="Group Kickboxing">Add to Cart</button>
+        </td>
+    
+        <td>
+          <img src="images/Client2_GroupPilates.jpg" alt="Group pilates class" width="200">
+          <h4>Group Pilates</h4>
+          <p>Improve flexibility and core strength.</p>
+          <button type="button" class="add-to-cart" data-item="Group Pilates">Add to Cart</button>
+        </td>
+    
+        <td>
+          <img src="images/Client2_GroupYoga.jpg" alt="Group yoga class" width="200">
+          <h4>Group Yoga</h4>
+          <p>Relaxing and strengthening yoga sessions.</p>
+          <button type="button" class="add-to-cart" data-item="Group Yoga">Add to Cart</button>
+        </td>
+      </tr>
+    
+      <!-- Row 3 -->
+      <tr>
+        <td>
+          <img src="images/Client2_IndividualKickboxing.jpg" alt="Individual kickboxing training" width="200">
+          <h4>Individual Kickboxing</h4>
+          <p>One-on-one kickboxing training.</p>
+          <button type="button" class="add-to-cart" data-item="Individual Kickboxing">Add to Cart</button>
+        </td>
+    
+        <td>
+          <img src="images/Client2_IndividualPilates.jpg" alt="Individual pilates training" width="200">
+          <h4>Individual Pilates</h4>
+          <p>Personalized pilates instruction.</p>
+          <button type="button" class="add-to-cart" data-item="Individual Pilates">Add to Cart</button>
+        </td>
+    
+        <td>
+          <img src="images/Client2_IndividualYoga.jpg" alt="Individual yoga session" width="200">
+          <h4>Individual Yoga</h4>
+          <p>Private yoga sessions tailored to you.</p>
+          <button type="button" class="add-to-cart" data-item="Individual Yoga">Add to Cart</button>
+        </td>
+      </tr>
+    </table>
+    
+  </main>
+
+  <footer>
+    <section aria-label="Newsletter subscription">
+      <h2>Subscribe to our Newsletter</h2>
+      <form>
+        <label for="subscribeEmailFooter">Email:</label>
+        <input id="subscribeEmailFooter" name="subscribeEmailFooter" type="email" placeholder="you@example.com" required>
+        <button id="subscribeBtn" type="button">Subscribe</button>
+      </form>
+    </section>
+
+    <section aria-label="Social media" class="social">
+      <h2>Follow Us</h2>
+      <ul>
+        <li><a href="#" aria-label="ABC Fitness on Facebook">Facebook</a></li>
+        <li><a href="#" aria-label="ABC Fitness on Instagram">Instagram</a></li>
+        <li><a href="#" aria-label="ABC Fitness on X">X</a></li>
+      </ul>
+    </section>
+
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us / Contact</a></li>
+        <li><a href="custom.html">Custom</a></li>
+      </ul>
+    </nav>
+
+    <p>&copy; 2025 ABC Fitness Studio</p>
+  </footer>
+</body>
+</html>

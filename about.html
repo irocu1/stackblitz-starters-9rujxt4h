@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width">
+  <title>ABC Fitness Studio | About Us / Contact</title>
+    
+    
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="script.js"></script>
+</head>
+
+<body>
+  <header>
+    <a href="index.html">
+      <img src="images/ABC logo.png" alt="ABC Fitness Studio logo" width="220">
+    </a>
+
+    <h1>ABC Fitness Studio</h1>
+
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us / Contact</a></li>
+        <li><a href="custom.html">Custom</a></li>
+      </ul>
+      <button type="button" aria-label="Menu">☰</button>
+    </nav>
+
+  </header>
+
+  <main>
+    <h2>About ABC Fitness Studio</h2>
+    <p>ABC Fitness Studio helps members build a healthy mind and body through classes, coaching, and a supportive community.</p>
+
+    <section>
+      <h3>Business Hours</h3>
+      <table>
+        <tr>
+          <th scope="col">Day</th>
+          <th scope="col">Hours</th>
+        </tr>
+        <tr>
+          <td>Mon–Fri</td>
+          <td>6:00 AM – 8:00 PM</td>
+        </tr>
+        <tr>
+          <td>Saturday</td>
+          <td>8:00 AM – 2:00 PM</td>
+        </tr>
+        <tr>
+          <td>Sunday</td>
+          <td>Closed</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h3>Contact Us</h3>
+
+      <form id="contactForm">
+        <label for="name">Name:</label>
+        <input id="name" name="name" type="text" required>
+
+        <label for="email">Email Address:</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="phone">Phone Number (optional):</label>
+        <input id="phone" name="phone" type="tel" placeholder="Optional">
+
+        <label for="message">Feedback / Order Information:</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <label>
+          <input type="checkbox" name="customPlan">
+          Custom Order
+        </label>
+
+        <button id="contactSubmitBtn" type="submit">Submit</button>
+        <button type="reset">Clear Form</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <section aria-label="Newsletter subscription">
+      <h2>Subscribe to our Newsletter</h2>
+      <form>
+        <label for="subscribeEmailFooter">Email:</label>
+        <input id="subscribeEmailFooter" name="subscribeEmailFooter" type="email" placeholder="you@example.com" required>
+        <button id="subscribeBtn" type="button">Subscribe</button>
+      </form>
+    </section>
+
+    <section aria-label="Social media" class="social">
+      <h2>Follow Us</h2>
+      <ul>
+        <li><a href="#" aria-label="ABC Fitness on Facebook">Facebook</a></li>
+        <li><a href="#" aria-label="ABC Fitness on Instagram">Instagram</a></li>
+        <li><a href="#" aria-label="ABC Fitness on X">X</a></li>
+      </ul>
+    </section>
+
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us / Contact</a></li>
+        <li><a href="custom.html">Custom</a></li>
+      </ul>
+    </nav>
+
+    <p>&copy; 2025 ABC Fitness Studio</p>
+  </footer>
+</body>
+</html>
